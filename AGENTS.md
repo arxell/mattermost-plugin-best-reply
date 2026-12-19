@@ -108,6 +108,8 @@ token), then hard-refresh the web client.
   sends a message. Selection quoting and Ctrl+Q keep their existing behavior.
 - Fragments are capped at 500 characters; whole-message quotes are not
   capped.
+- Hide Mattermost's native selection quote button while the plugin is active
+  so it does not overlap the plugin's selection popup; see `docs/api.md`.
 - Mobile clients must always see a readable markdown quote in the message
   body — never props-only rendering.
 

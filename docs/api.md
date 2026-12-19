@@ -31,6 +31,10 @@ Consequences for selection quoting (`webapp/src/utils/selection.ts`):
   `/^[a-z0-9]{26}$/i` — otherwise the literal `"text"` is mistaken for a
   post id.
 - Post ids are 26 lowercase alphanumeric characters.
+- Mattermost's native selection quote button is rendered in `#root-portal`
+  with the class `QuoteSelectionButton`. Best Reply hides that button while
+  the plugin is active so it does not overlap the plugin's selection popup.
+  This selector comes from observed host markup and may change with the host.
 
 ## Plugin registry
 

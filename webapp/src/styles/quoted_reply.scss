@@ -256,6 +256,11 @@ body.quoted-reply-plugin-active {
     }
 }
 
+// Mattermost's native selection popup overlaps the plugin's quote action.
+body.quoted-reply-plugin-active #root-portal button.QuoteSelectionButton {
+    display: none !important;
+}
+
 .best-reply-selection-popup {
     position: fixed;
     z-index: 1500;
